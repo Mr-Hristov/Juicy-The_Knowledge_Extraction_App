@@ -1,0 +1,1 @@
+fetch('http://localhost:3000/').then(res => res.text()).then(text => console.log(text.substring(0, 200))).catch(err => console.error(err.message));
